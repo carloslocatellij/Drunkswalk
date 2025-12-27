@@ -53,7 +53,7 @@ logfire==4.13.0
 logfire-api==4.13.0
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
-mcp==1.17.0
+mcp==1.23.0
 mdurl==0.1.2
 mistralai==1.9.11
 msgpack==1.1.0
